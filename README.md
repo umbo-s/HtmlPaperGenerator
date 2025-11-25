@@ -33,7 +33,7 @@ The tool will automatically map the available columns to the required fields and
 > ⚠️ **Currently, this release is available for Linux only.**  
 > Windows version will be available soon.
 
-1. Download the Linux executable from the [releases page](#releases).
+1. Download the Linux executable from the [releases page](https://github.com/umbo-s/HtmlPaperGenerator/releases).
 2. Make the file executable:
    ```bash
    chmod +x PaperHTMLGenerator
